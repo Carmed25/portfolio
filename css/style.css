@@ -25,14 +25,134 @@ body {
     box-sizing: border-box;
 }
 
+nav {
+  display: flex;
+  justify-content: space-between;
+  height: 79px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+/*voir si padding-right et left sont utiles ou pas*/
+#menu {
+  display: flex;
+  justify-content: space-between;
+  gap: 68px;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 400;
+  padding-right: 50px;
+  padding-left: 50px;
+}
+
+nav img {
+  width: 61.09px;
+  height: 19px;
+}
+
+.cadre {
+  height: 35px;
+  align-items: flex-end;
+  display: flex;
+}
+
 a {
     color: inherit;
     text-decoration: none;
 }
 
+
+
+#menu .cadre a:hover {
+    color: #0065FC;
+    border-top: 2px solid #0065FC;
+    padding-top: 35px; /*trait à la bordure */
+}
+
+header{
+    gap: 35px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.titre {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+
+/*---------barre de filtre  espacement et cadre à revoir------*/
+
+.filter-bar {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  max-width: 758px;
+  /*width: 100%*/
+  height: 50px;
+}
+
+.filter-bar h2{
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/*marge et alignement vertical à revoir*/
+
+.filter-cards article {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: solid 2px #D9D9D9;
+  border-radius: 25px;
+  padding: 4px 19px 4px 19px;
+  height: 50px;
+}
+
+
+.filter-cards h3 {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.filter-cards a:hover {
+background-color: #DEEBFF;
+}
+
+
+.filter-cards {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+/*--------infobar ok ---------------*/
+
+.infobar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.fa-solid.fa-info {
+  border: 1px #D9D9D9 solid;
+  border-radius: 50%;
+  height: 24px;
+  width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .section-title {
     margin: 0;
     font-size: 22px;
+}
+
+p{
+    font-size: 16px;
+    font-weight: 400;
 }
 
 .card {
@@ -69,11 +189,79 @@ a {
     border-radius: 20px;
     padding: 30px;
     box-sizing: border-box;
+
 }
 
-/****** Hebergements ***********/
+/****** Hebergements *****OK******/
 .hebergements {
     width: 65%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hebergements-cards {
+     display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  box-sizing: border-box;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.hebergements-cards a {
+  width: calc(33% - 20px);
+  height: calc(50% - 30px);
+}
+
+.hebergements-cards .card {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  max-height: 207.25px;
+  gap:8px;
+}
+
+.hebergements-cards img {
+  width: 100%;
+  height: 100%;
+  height: 124px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  /*! border: 5px red solid; */
+}
+
+.hebergements-cards .card-content {
+  display: flex;
+  flex-direction: column;
+  padding-left: 15px;
+  padding-right: 15px;
+  gap:8px;
+  box-sizing: border-box;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.hebergements-cards .card-title {
+  margin: 0;
+}
+
+.hebergements-cards .card-subtitle {
+  font-size: 14px;
+  margin: 0;
+}
+
+.hebergements-cards .card-txt {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  gap: 8px;
+}
+
+
+.subtitle {
+  font-size: 18px;
+  margin: 0;
 }
 
 /****** Populaires ***********/
@@ -121,8 +309,85 @@ a {
     margin-bottom: 5px;
 }
 
+/********Activites*******/
+
+.activity {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1340px;
+    gap: 30px;
+}
+
+.activity-cards {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    /*height: 439px;*/
+    gap: 30px;
+}
 
 
+.activity-cards .card {
+  display: flex;
+  flex-direction: column;
+  padding:0;
+  height: 439px;
+  gap: 10px;
+}
+
+.activity-cards img {
+  width: 100%;
+  height: 380px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+  
+.activity-cards a {
+  width: 25%;
+}
+
+.activity-cards .card-title {
+  padding: 20px 19px 20px 19px;
+  height: 59px;
+  display: flex;
+  justify-content: normal;
+  align-items: center;
+}
+
+
+
+/* --------footer------ok----*/
+
+footer {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  background-color: #F2F2F2;
+}
+
+.menu-footer {
+  display: flex;
+  flex-direction: column;
+  flex: 3;
+} 
+
+.menu-footer h2{
+    padding-left: 20px;
+    margin-bottom: 0;
+    font: size 18px;
+}
+
+.list-footer {
+  list-style: none;
+  padding-left: 20px;
+  gap: 15px;
+  display: flex;
+  flex-direction: column;
+
+}
 
 /* Le code ci-dessous correspond à la version responsive uniquement */
 
