@@ -16,6 +16,8 @@
 body {
     display: flex;
     justify-content: center;
+    flex-direction: column;
+    gap: 30px;
 }
 
 .main-container {
@@ -23,50 +25,67 @@ body {
     max-width: 1440px;
     padding: 0 50px;
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
 }
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  height: 79px;
-  align-items: center;
-  margin-bottom: 30px;
-}
-/*voir si padding-right et left sont utiles ou pas*/
-#menu {
-  display: flex;
-  justify-content: space-between;
-  gap: 68px;
-  list-style: none;
-  font-size: 16px;
-  font-weight: 400;
-  padding-right: 50px;
-  padding-left: 50px;
-}
-
-nav img {
-  width: 61.09px;
-  height: 19px;
-}
-
-.cadre {
-  height: 35px;
-  align-items: flex-end;
-  display: flex;
-}
-
 a {
     color: inherit;
     text-decoration: none;
 }
 
 
+/*--------------navigation----------*/
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    height: 79px;
+    align-items: center;
+    width: 100%;
+}
+
+#menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 68px;
+    list-style: none;
+    font-size: 16px;
+    font-weight: 400;
+    padding-right: 50px;
+    padding-left: 50px;
+    align-items: center;
+    height:100%
+}
+
+nav img {
+    width: 61.09px;
+    height: 19px;
+    padding: 30px 50px 30px 50px;
+}
+
+.cadre {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+}
+.cadre a{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
 
 #menu .cadre a:hover {
     color: #0065FC;
-    border-top: 2px solid #0065FC;
-    padding-top: 35px; /*trait à la bordure */
+    border-top: 2px solid #0065FC; 
+    /*display: flex;*/
+    align-items: center;
 }
+
+
+/*-------------header--------*/
 
 header{
     gap: 35px;
@@ -76,10 +95,10 @@ header{
 
 
 .titre {
-  display: flex;
-  gap: 8px;
-  flex-direction: column;
-  height: 53px;
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+    height: 53px;
 }
 
 .titre p {
@@ -260,7 +279,6 @@ input[type="text"]::placeholder {
     align-items: center;
     gap: 10px;
     height: 24px;
-    margin-bottom: 35px;
 }
 
 .fa-solid.fa-info {
@@ -286,7 +304,13 @@ input[type="text"]::placeholder {
 }
 
 
+/******* section main ******/
 
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
 
 .section-title {
     margin: 0;
@@ -325,6 +349,8 @@ p{
 .hebergements-and-populaires {
     display: flex;
     justify-content: space-between;
+    gap: 40px;
+
 }
 
 .hebergements-and-populaires section {
