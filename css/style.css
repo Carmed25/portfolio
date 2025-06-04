@@ -195,7 +195,6 @@ input[type="text"]::placeholder {
 
 .filter-bar {
     display: flex;
-    flex-direction: row;
     gap: 15px;
     height: 50px;
 } 
@@ -207,7 +206,6 @@ input[type="text"]::placeholder {
 
 .filter-cards {
     display: flex;
-    flex-direction: row;
     gap: 15px;
     align-items: center;
 }
@@ -234,39 +232,43 @@ input[type="text"]::placeholder {
 .filter-icon {
     width:22px;
     height:22px;
-    text-align: center;
+    /*text-align: center;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .fa-solid.fa-money-bill-wave::before{
-    width: 22px;
+    /*width: 22px;
     display: block;
     height: 16.26px;
-    margin-top: 2.87px;
+    margin-top: 2.87px;*/
+    font-size: 16px;
 }
 
 .fa-solid.fa-person::before{
-    width:13.44px;
+    /*width:13.44px;
     height: 22px;
     display: block;
-    margin-left: 4px;
+    margin-left: 4px;*/
     font-size: 22px;
 }
 
 .fa-solid.fa-heart::before {
-    display: block;
+    /*display: block;
     width: 22px;
     height: 18.33px;
-    margin-top: 2px;
-    font-size: 18.33px;
+    margin-top: 2px;*/
+    font-size: 18px;
 }
 
 .fa-solid.fa-fire::before {
-    display: block;
+    /*display: block;
     width: 18px;
     height: 20.08px;
     margin-top: 1px;
-    margin-left: 2.5px;
-    font-size: 18px;
+    margin-left: 2.5px;*/
+    font-size: 20px;
 }
 
 .filter-cards h3 {
@@ -567,6 +569,7 @@ footer {
     .filter-bar {
         flex-direction: column;
         gap: 20px;
+        height: auto;
     }
 
     .filter-bar h2 {
@@ -576,7 +579,12 @@ footer {
     .infobar {
         margin-top: 35px;
     }
-    
+
+
+    .filter-cards h3{
+        font-size: 16px;
+        font-weight:700; 
+    }
     
     .hebergements-and-populaires {
         flex-direction: column;
@@ -703,6 +711,10 @@ footer {
 
     .filter-cards a {
         width: calc(50% - 5px);
+    }
+    .filter-cards h3{
+        font-size: 14px;
+        font-weight:700; 
     }
 
     /*-----hebergements et populaires---*/
