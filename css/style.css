@@ -502,6 +502,10 @@ p{
     gap: 30px;
 }
 
+.activity-cards a {
+    width: 25%;
+    height: 439px;
+}
 
 .activity-cards .card {
     display: flex;
@@ -516,14 +520,16 @@ p{
     border-top-right-radius: 20px;
 }
   
-.activity-cards a {
-    width: 25%;
-    height: 439px;
-}
+
 
 .activity-cards .card-title {
     padding: 20px 19px 20px 19px;
     margin: 0;
+    display: flex;
+    align-items: center;
+    height: 59px;
+    box-sizing: border-box;
+
 }
 
 
@@ -616,6 +622,21 @@ footer {
     .populaires-cards .card-subtitle {
         font-size: 13px;
     }
+
+    .activity-cards a{
+        height: auto;
+    }
+    .activity-cards img{
+        height: 200px;
+    }
+    .activity-cards .card-title{
+        display: flex;
+        align-items: center;
+        height: 70px;
+    }
+
+
+
 }
 
 /* Small devices (phones, less than 768px) */
@@ -638,14 +659,21 @@ footer {
         padding-left: 0;
         padding-right: 0;
         gap: 0;
+        height: auto;
     }
 
     .cadre{
-        align-items: center;
         width: 50%;
-        height: 19px;
-        padding-bottom: 15px;
         margin: 0;
+        box-sizing: border-box;
+    }
+
+    .cadre a{
+        display: flex;
+        height: 100%;
+        padding-bottom: 15px;
+        width: 100%;
+        justify-content: center;
     }
 
         #menu .cadre a:hover {
