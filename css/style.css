@@ -359,7 +359,7 @@ p{
 
 .hebergements-and-populaires section {
     /*background-color: var(--main-bg-color);*/
-    border-radius: 20px;
+    /*border-radius: 20px;*/
     padding: 30px;
     box-sizing: border-box;
 
@@ -372,6 +372,7 @@ p{
     flex-direction: column;
     gap: 30px;
     background-color: var(--main-bg-color);
+    border-radius: 20px;
 }
 
 .hebergements-cards {
@@ -439,6 +440,7 @@ p{
 .populaires {
     width: 32%;
     background-color: var(--main-bg-color);
+    border-radius: 20px;
 }
 
 .populaires-title {
@@ -764,6 +766,7 @@ footer {
         gap: 15px;
         display: flex;
         flex-direction: column;
+        border-radius: 0;
     }
 
     .populaires-cards {
